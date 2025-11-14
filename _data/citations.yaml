@@ -1,0 +1,173 @@
+- id: doi:10.1038/s41588-023-01557-x
+  tags:
+  - sythetic lethality
+  - cancer
+- id: doi:10.1007/978-3-031-30065-3_2
+  tags:
+  - PARP Inhibitors
+  - Synthetic lethality
+  - Cancer
+  - Drug resistance
+- id: doi:10.1016/j.cels.2023.04.005
+  tags:
+  - genetic interaction
+- id: doi:10.1016/j.trecan.2023.02.002
+  tags:
+  - synthetic lethality
+  - paralogs
+  - CRISPR screening
+  - target identification
+- id: doi:10.1016/j.cels.2021.08.006
+  tags:
+  - paralogs
+  - gene duplication
+  - genetic interactions
+  - synthetic lethality
+  - CRISPR screens
+- id: doi:10.1016/j.ctarc.2021.100376
+- id: doi:10.1371/journal.pgen.1009354
+  tags:
+  - cancer
+  - synthetic lethality
+- id: doi:10.1371/journal.pcbi.1007578
+- id: doi:10.7554/eLife.58925
+- id: doi:10.1038/s41467-019-14224-9
+- id: doi:10.1371/journal.pgen.1008466
+  tags:
+  - cancer
+  - synthetic lethality
+- id: doi:10.1158/2159-8290.CD-18-0389
+  tags:
+  - cancer
+  - synthetic lethality
+- id: doi:10.1016/j.trecan.2018.08.003
+  tags:
+  - synthetic lethality
+  - heterogeneity
+  - robustness
+  - genetic screening
+  - penetrance
+- id: doi:10.1042/EBC20180002
+  tags:
+  - systems biology
+  - biochemical techniques and resources
+  - data integration
+  - metabolic regulation
+- id: doi:10.1038/s41598-018-29043-z
+  tags:
+  - cancer
+  - proteomics
+- id: doi:10.1038/s41388-018-0368-z
+- id: doi:10.1158/2159-8290.CD-17-0603
+  tags:
+  - cancer
+  - synthetic lethality
+- id: doi:10.1007/978-1-4939-7493-1_5
+- id: doi:10.1016/j.cels.2017.09.011
+  tags:
+  - cancer
+  - breast cancer
+  - proteomics
+  - protein complexes
+  - post-transcriptional control
+  - driver gene mutation
+  - proteogenomics
+  - E-cadherin
+- id: doi:10.1101/pdb.prot091983
+  tags:
+  - Computational Biology
+  - Genetics
+  - Yeast Genetics
+  - High-Throughput Analysis
+  - Yeast
+- id: doi:10.1101%2Fpdb.top079905
+  tags:
+  - Genetics
+  - Yeast Genetics
+  - High-Throughput Analysis
+  - Yeast
+  - Genome Analysis
+- id: doi:10.1101%2Fgad.295287.116
+  tags:
+  - pre-mRNA splicing
+  - chromatin
+  - fission yeast
+  - Prp16
+  - Swr1 complex
+- id: doi:10.1038/ncomms13837
+- id: doi:10.1016/j.celrep.2016.02.023
+  tags:
+  - cancer
+  - synthetic lethality
+- id: doi:10.1371/journal.pgen.1005074
+- id: doi:10.1186/s12864-015-1300-3
+  tags:
+  - Visual Cortex
+  - Epistatic Interaction
+  - Epistatic Effect
+  - Epistatic Regulation
+  - Merck Research Laboratory
+- id: doi:10.1186/s13073-014-0068-4
+- id: doi:10.1016/j.ccr.2014.08.008
+- id: doi:10.1016/j.celrep.2014.01.029
+- id: doi:10.1016/j.celrep.2013.11.040
+- id: doi:10.1038/nrg3574
+- id: doi:10.1016/j.celrep.2013.05.007
+- id: doi:10.1093/gbe/evt074
+  tags:
+  - essentiality
+  - modularity
+  - yeast
+  - redundancy
+  - genetic interactions
+  - protein complexes
+- id: doi:10.1371/journal.pgen.1003101
+- id: doi:10.1016/j.molcel.2012.05.028
+- id: doi:10.1007/978-1-4614-3567-9_7
+  tags:
+  - Interaction Network
+  - Genetic Interaction
+  - Epistatic Interaction
+  - Protein Interaction Data
+  - Duplicate Gene Pair
+- id: doi:10.1128/mcb.05182-11
+- id: doi:10.1186/1752-0509-5-80
+- id: doi:10.1007/978-1-61779-276-2_17
+- id: doi:10.1186/1471-2105-11-197
+- id: doi:10.1101/2024.10.11.617835
+- id: doi:10.1101/2024.09.26.615228
+- id: doi:10.1093/narcan/zcad056
+  tags:
+  - gene regulatory network
+  - gene dependency
+  - CRISPR screens
+  - transcription factor activity
+- id: doi:10.15252/msb.202311987
+  tags:
+  - copy number variation
+  - dispensability
+  - paralogs
+  - robustness
+  - tumor genome evolution
+- id: doi:10.26508/lsa.202201885
+  tags:
+  - RPPA
+  - antibodies
+  - proteogenomics
+  - cancer
+- id: doi:10.1016/j.crmeth.2022.100288
+  tags:
+  - proteomics
+  - proteogenomics
+  - machine learning
+  - reproducibility
+  - transcriptomics
+- id: doi:10.1016/j.cels.2017.06.002
+  tags:
+  - genetic interactions
+  - synthetic lethality
+  - cancer
+  - precision medicine
+  - RNAi
+  - CRISPR
+  - network biology
